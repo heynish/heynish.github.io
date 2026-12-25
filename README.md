@@ -1,3 +1,3 @@
-# Maps of Switzerland made from public data
+# Projects by Nishant Modi
 
 https://heynish.github.io/
